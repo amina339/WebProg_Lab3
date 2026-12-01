@@ -1,0 +1,50 @@
+/* адаптив: планшет и телефон */
+@media (max-width: 768px) {
+  .game-container {
+    max-width: 100%;
+  }
+
+  .cell {
+    font-size: 22px;
+  }
+
+  /* показываем мобильные кнопки */
+  .mobile-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+  }
+
+  .mobile-controls div {
+    display: flex;
+    gap: 8px;
+  }
+
+  .mobile-controls button {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    border: none;
+    border-radius: 8px;
+    background: #e78ea9;
+    color: #fff;
+  }
+
+  body.modal-open .mobile-controls {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-controls button {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  
+  .cell {
+    font-size: 18px;
+  }
+}

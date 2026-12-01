@@ -1,0 +1,19 @@
+.game-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* заголовок и очки */
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* панель с кнопками */
+.game-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
