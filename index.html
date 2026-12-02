@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2048</title>
+  <link rel="icon" href="/WebProg_Lab3/assets/favicon-HiJf5EDI.png" type="image/x-icon">
+  <script type="module" crossorigin src="/WebProg_Lab3/assets/index-fSaygZZh.js"></script>
+  <link rel="stylesheet" crossorigin href="/WebProg_Lab3/assets/index-BmSlglgS.css">
+</head>
+<body>
+  <div class="game-container">
+    <header class="game-header">
+      <h1>2048</h1>
+      <div class="score-box">
+        <span class="score-label">Очки</span>
+        <span id="score">0</span>
+      </div>
+    </header>
+
+    <div class="game-buttons">
+      <button id="btn-new">Начать заново</button>
+      <button id="btn-undo">Отменить ход</button>
+      <button id="btn-leaderboard">Таблица лидеров</button>
+    </div>
+
+    <div id="board" class="board"></div>
+
+  </div>
+
+  <div class="modal" id="game-over-modal">
+    <div class="modal-content">
+      <p id="game-over-message">Игра окончена</p>
+      <input type="text" id="player-name" placeholder="Ваше имя" maxlength="20">
+      <button id="btn-save-score">Сохранить результат</button>
+      <button id="btn-restart">Начать заново</button>
+    </div>
+  </div>
+
+  <div class="modal" id="leaderboard-modal">
+    <div class="modal-content">
+      <h2>Таблица лидеров</h2>
+      <table>
+        <thead>
+          <tr><th>Имя</th><th>Очки</th><th>Дата</th></tr>
+        </thead>
+        <tbody id="leaderboard-body"></tbody>
+      </table>
+      <button id="btn-close-leaderboard">Закрыть</button>
+    </div>
+  </div>
+
+</body>
+</html>
