@@ -24,3 +24,16 @@ export function getLeaderboard() {
   return data ? JSON.parse(data) : [];
 }
 
+// Сохранить новый результат
+export function saveScore(name, score) {
+  const leaderboard = getLeaderboard();
+  const date = new Date().toLocaleDateString();
+  
+  leaderboard.push({ name, score, date });
+  
+  // топ-10
+  leaderboard.sort((a, b) => b.score - a.score);
+  const top10 = leaderboard.slice(0, 10);
+  
+  localStorage.setItem('2048_webgame_leaderboard', JSON.stringify(top10));
+}
