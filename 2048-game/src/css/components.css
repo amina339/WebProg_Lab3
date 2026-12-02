@@ -1,7 +1,7 @@
 /* Блок очков */
 .score-box {
   background: #f7b6c9;
-  color: #fff;
+  color: #000000;
   padding: 8px 16px;
   border-radius: 6px;
   text-align: center;
@@ -22,7 +22,7 @@
   border: none;
   border-radius: 6px;
   background: #e78ea9;
-  color: #fff;
+  color: #000000;
   cursor: pointer;
 }
 
@@ -35,7 +35,7 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
-  background: #f2c4d3;
+  background: #0e0e0e;
   padding: 10px;
   border-radius: 8px;
   aspect-ratio: 1 / 1;
@@ -55,15 +55,15 @@
 /* Цвета плиток */
 .tile-2    { background: #ffe4ec; }
 .tile-4    { background: #ffd1e0; }
-.tile-8    { background: #ffb3cc; color: #fff; }
-.tile-16   { background: #ff94b8; color: #fff; }
-.tile-32   { background: #ff7aa5; color: #fff; }
-.tile-64   { background: #f75f92; color: #fff; }
-.tile-128  { background: #e84a80; color: #fff; font-size: 24px; }
-.tile-256  { background: #d63a6f; color: #fff; font-size: 24px; }
-.tile-512  { background: #c22b5e; color: #fff; font-size: 24px; }
-.tile-1024 { background: #a81f4d; color: #fff; font-size: 20px; }
-.tile-2048 { background: #8c143c; color: #fff; font-size: 20px; }
+.tile-8    { background: #ffb3cc;}
+.tile-16   { background: #ff94b8; }
+.tile-32   { background: #ff7aa5; }
+.tile-64   { background: #f75f92; }
+.tile-128  { background: #e84a80; font-size: 24px; }
+.tile-256  { background: #d63a6f; font-size: 24px; }
+.tile-512  { background: #c22b5e; font-size: 24px; }
+.tile-1024 { background: #a81f4d; font-size: 20px; }
+.tile-2048 { background: #8c143c; font-size: 20px; }
 
 /* Модальные окна */
 .modal {
@@ -98,7 +98,7 @@
 
 .modal-content button {
   background: #e78ea9;
-  color: #fff;
+  color: #000000;
   border: none;
   cursor: pointer;
 }
