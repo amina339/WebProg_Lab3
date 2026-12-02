@@ -1,4 +1,6 @@
-export function setupControls(handleMove) {
+import { handleMove } from './game_state.js';
+
+export function setupControls() {
   
   // клавиатура для десктопа
   document.addEventListener('keydown', (e) => {
@@ -7,7 +9,7 @@ export function setupControls(handleMove) {
 
     switch (e.key) {
       case 'ArrowUp': handleMove('up'); break;
-      case 'ArrowDown': handleMove('dow n'); break;
+      case 'ArrowDown': handleMove('down'); break;
       case 'ArrowLeft': handleMove('left'); break;
       case 'ArrowRight': handleMove('right'); break;
     }
